@@ -96,7 +96,7 @@ starksm@Scotts-Mac-Studio runner-web % mvn test
 
 
 ```
-[Full SE 17 run log](https://github.com/jakartaredhat/hibernate-data-tck/files/15267590/se-17-run.txt)
+[Full SE 17 run log](https://github.com/user-attachments/files/15540892/se-17-run.txt)
 
 
 # Java SE 21 Results
@@ -139,4 +139,4 @@ starksm@Scotts-Mac-Studio runner-web % mvn test
 [INFO] ------------------------------------------------------------------------
 
 ```
-[Full Java SE 21 run log](https://github.com/jakartaredhat/hibernate-data-tck/files/15267600/se-21-run.txt)
+[Full Java SE 21 run log](https://github.com/user-attachments/files/15540893/se-21-run.txt)
