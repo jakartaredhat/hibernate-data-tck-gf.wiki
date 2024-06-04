@@ -7,8 +7,10 @@ Red Hat
 
 ### Implementation
 
-HIbernate ORM 6.6.0.Alpha1
-https://hibernate.org/orm/releases/6.6/
+Hibernate ORM 6.6.0.Alpha1
+https://hibernate.org/orm/releases/6.6/<br>
+GlassFish Web 7.0.14
+https://glassfish.org/download.html
 
 ### Specification
 
