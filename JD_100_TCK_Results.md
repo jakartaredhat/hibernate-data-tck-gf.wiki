@@ -9,8 +9,8 @@ Red Hat
 
 Hibernate ORM 6.6.0.Alpha1
 https://hibernate.org/orm/releases/6.6/<br>
-GlassFish Web 7.0.14
-https://glassfish.org/download.html
+GlassFish 8.0.0-JDK17-M6
+https://github.com/eclipse-ee4j/glassfish/releases/download/8.0.0-M6/glassfish-8.0.0-JDK17-M6.zip
 
 ### Specification
 
@@ -92,13 +92,12 @@ starksm@Scotts-Mac-Studio runner-web % mvn test
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  24.566 s
-[INFO] Finished at: 2024-06-03T18:54:41-05:00
+[INFO] Total time:  25.869 s
+[INFO] Finished at: 2024-06-10T21:38:37-05:00
 [INFO] ------------------------------------------------------------------------
 
-
 ```
-[Full SE 17 run log](https://github.com/user-attachments/files/15540892/se-17-run.txt)
+[Full SE 17 run log](https://github.com/user-attachments/files/15781389/se-17-run.txt)
 
 
 # Java SE 21 Results
@@ -136,9 +135,9 @@ starksm@Scotts-Mac-Studio runner-web % mvn test
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  24.996 s
-[INFO] Finished at: 2024-06-03T17:52:43-06:00
+[INFO] Total time:  27.435 s
+[INFO] Finished at: 2024-06-10T20:34:31-06:00
 [INFO] ------------------------------------------------------------------------
 
 ```
-[Full Java SE 21 run log](https://github.com/user-attachments/files/15540893/se-21-run.txt)
+[Full Java SE 21 run log](https://github.com/user-attachments/files/15781370/se-21-run.txt)
